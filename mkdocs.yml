@@ -1,0 +1,74 @@
+site_name: transversa
+site_description: Hypergraph dualization and domination, with certificates
+site_author: Yunus Imanov
+site_url: https://yunusimanov.github.io/transversa/
+repo_url: https://github.com/yunusimanov/transversa
+repo_name: yunusimanov/transversa
+edit_uri: edit/main/docs/
+copyright: Copyright 2026 Yunus Imanov. Licensed under MPL-2.0.
+
+theme:
+  name: material
+  features:
+    - content.code.copy
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Quick start: quickstart.md
+  - User guide:
+      - Hypergraphs: user_guide/hypergraphs.md
+      - Minimal transversals: user_guide/enumeration.md
+      - Duality testing: user_guide/duality.md
+      - Domination and polynomials: user_guide/domination.md
+      - Recognition with certificates: user_guide/recognition.md
+      - NetworkX and the command line: user_guide/networkx.md
+  - Theory: theory.md
+  - API reference: api.md
+  - References: references.md
+  - Changelog: changelog.md
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+          options:
+            docstring_style: numpy
+            show_source: false
+            show_root_heading: true
+            members_order: source
+            merge_init_into_class: true
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.highlight
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true
+  - pymdownx.superfences
+
+extra_javascript:
+  - assets/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
