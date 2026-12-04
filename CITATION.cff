@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "transversa: hypergraph dualization, domination and certified recognition"
+type: software
+authors:
+  - family-names: Imanov
+    given-names: Yunus
+    email: yunus.imanov.fz@student.aztu.edu.az
+    affiliation: >-
+      Department of Engineering Mathematics and Artificial Intelligence,
+      Azerbaijan Technical University, Baku, Azerbaijan
+version: 0.1.0
+date-released: 2026-12-04
+license: MPL-2.0
+repository-code: "https://github.com/yunusimanov/transversa"
+url: "https://yunusimanov.github.io/transversa"
+abstract: >-
+  transversa is a Python library for hypergraph dualization and domination.
+  It enumerates minimal transversals with output-sensitive algorithms (MMCS
+  and Fredman-Khachiyan), tests duality with a verifiable certificate,
+  computes transversal and domination polynomials exactly, and recognizes
+  beta-acyclic hypergraphs, chordal graphs and strongly chordal graphs with
+  certificates that can be checked independently. It integrates with
+  NetworkX.
+keywords:
+  - hypergraph
+  - minimal transversals
+  - hypergraph dualization
+  - dominating sets
+  - domination polynomial
+  - strongly chordal graphs
+  - beta-acyclic hypergraphs
+  - certifying algorithms
