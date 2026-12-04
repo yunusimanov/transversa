@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/yunusimanov/transversa/actions/workflows/ci.yml/badge.svg)](https://github.com/yunusimanov/transversa/actions/workflows/ci.yml)
 [![Docs](https://github.com/yunusimanov/transversa/actions/workflows/docs.yml/badge.svg)](https://yunusimanov.github.io/transversa)
+[![PyPI](https://img.shields.io/pypi/v/transversa?label=PyPI&color=blue&style=flat)](https://pypi.org/project/transversa/)
+[![Python](https://img.shields.io/pypi/pyversions/transversa?label=Python&style=flat&cacheSeconds=86400)](https://pypi.org/project/transversa/)
 [![License: MPL 2.0](https://img.shields.io/badge/License-MPL_2.0-blue.svg)](LICENSE)
 
 **Hypergraph dualization and domination, with certificates.**
